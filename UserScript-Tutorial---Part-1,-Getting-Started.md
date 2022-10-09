@@ -1,6 +1,6 @@
-# UserScript Tutorial
+# UserScript Tutorial - Part 1, Getting Started
 
-Welcome to the **UserScript's Tutorial**!
+Welcome to the first **UserScript's Tutorial**!
 
 Here you'll learn how to start making **UserScripts**, believe me you can do a lot of cool things with it!
 
