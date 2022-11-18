@@ -8,7 +8,7 @@ By the end of this lesson, you will be able to make much more complex UserScript
 
 OK, let's start!
 
-Well, the first thing you'll need to do is to **setup** your script, you should be able to do this without help, go back to the **part 1** if you have any questions.
+Well, the first thing you'll need to do is to **setup** your script, you should be able to do this without help, go back to the **part 1** if you have any questions. This time we will do a UserScript for VCS, don't worry, only the opcodes change!
 
 After you setup your Userscript (creating the .txt file, identifying it...), let me introduce you to **Labels**!
 
